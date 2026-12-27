@@ -27,8 +27,8 @@ ollama pull nomic-embed-text    # ~274 MB local embedding model
 
 ### 2. Clone the repo & install Python packages
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
-cd Reducate_task
+git clone https://github.com/Bharathreddy-1010/reducate-ai-ds-assignment.git
+cd reducate-ai-ds-assignment
 
 python3 -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
