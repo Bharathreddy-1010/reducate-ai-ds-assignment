@@ -4,7 +4,7 @@
 
 A local, offline-ready document Q&A assistant built with **zero paid or cloud APIs** and **minimal, readable Python** (no LangChain, LlamaIndex, or external vector DB). Every answer cites its source PDF page and passage — and when the answer is not in the PDF, the app calmly says **`Not found in the document.`** instead of guessing.
 
-This repository covers **Parts A, B, and C**, plus the **1-page note** and **3-minute Vice Chancellor demo script** for **Part D**.
+This repository covers **Parts A, B, and C**, plus the **1-page note** (`ONE_PAGE_NOTE.md`).
 
 ---
 
@@ -101,7 +101,6 @@ Scored strictly from public data (`2026-12-27`) across **6 weighted criteria tot
 | `eval_questions.csv` & `eval_*.csv` | 25 user-authored test questions + all 4 real evaluation runs (baseline + 3 single-change experiments). |
 | `university_scoring.xlsx` / `university_research.csv` / `methodology.md` | Part C 25-university readiness ranking, 427 live evidence rows, and methodology. |
 | `ONE_PAGE_NOTE.md` | Tools used (AI disclosure), time spent, and week-one plan for Coding Pro / Planto.ai. |
-| `DEMO_SCRIPT_3MIN.md` | Plain-language 3-minute demo script pitching to a university Vice Chancellor. |
 | `aicte_aids_circulam.pdf` | Public source document (AICTE 2021 Model Curriculum for B.Tech AI & DS, 157 PDF pages; printed page = PDF page − 1). |
 
 ---

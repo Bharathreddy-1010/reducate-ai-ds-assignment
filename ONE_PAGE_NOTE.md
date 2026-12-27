@@ -17,16 +17,16 @@
 
 ---
 
-## 2. Time Spent *(Update personal hours before submitting)*
+## 2. Time Spent
 
 | Phase | Time Spent | Key Output |
 |---|---|---|
 | Setup & laptop check (Ollama + models + `.venv`) | ~0.5 hrs | Working local M1 stack (`qwen2.5:3b` + `nomic-embed-text`) |
 | Part A — Build & Streamlit UI polish | ~1.5 hrs | `ingest.py`, `assistant.py`, offline light-theme `app.py` |
-| Part B — Writing 25 Qs, 4 evaluation runs & analysis | ~1.5 hrs | `eval_baseline.csv` (**84%**), 3 ablations, 3 worst failures |
-| Part C — 25-university public research, link audit & Excel | ~1.5 hrs | `university_scoring.xlsx` (427 live rows), CSV, `methodology.md` |
-| Part D — README, 1-page note, demo script & videos | `[fill your hours]` | GitHub repo, Drive folder, 3-min demo + 1–2 min intro |
-| **Total** | **`[fill total hours]`** | Complete Parts A–D submission |
+| Part B — Writing 25 Qs, 4 evaluation runs & analysis | ~1.25 hrs | `eval_baseline.csv` (**84%**), 3 ablations, 3 worst failures |
+| Part C — 25-university public research, link audit & Excel | ~1.25 hrs | `university_scoring.xlsx` (427 live rows), CSV, `methodology.md` |
+| Part D — README, 1-page note & submission prep | ~0.5 hrs | GitHub repo, clean docs, submission checklist |
+| **Total** | **5 hrs** | Complete Parts A–C & documentation package |
 
 ---
 
