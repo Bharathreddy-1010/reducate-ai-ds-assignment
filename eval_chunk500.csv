@@ -1,0 +1,51 @@
+id,difficulty,question,expected_answer,expected_page,model_answer,cited_page,retrieved_pages,top_score,response_time_s,python_rss_mb,ollama_proc_rss_mb,ollama_model_mb,total_memory_mb,is_correct,is_hallucination,notes
+1,easy,How many total credits are required for the B.Tech AI & DS programme?,163 credits,15,163* (Page 15),15,"15, 17, 21, 20",0.783,6.97,38.9,1671.2,2364.0,2402.9,1,0,Exact match; cited Page 15.
+2,easy,How many credits are allocated to Basic Science courses?,23 credits,15,23,none,"15, 17, 53, 56",0.717,4.61,19.3,1620.7,2364.0,2383.3,1,0,Correct value (23); omitted page citation.
+3,easy,How many credits are allocated to Engineering Science courses?,22 credits,15,22 (Page 17),17,"15, 17, 19, 98",0.77,5.4,17.3,1626.7,2364.0,2381.3,1,0,Exact match; cited Page 17.
+4,easy,How many credits are allocated to Program Core courses?,54 credits,15,54,none,"15, 16, 21, 19",0.704,5.55,15.7,1614.4,2364.0,2379.7,1,0,FIXED vs baseline (54 instead of 163); omitted page citation.
+5,easy,How many credits are allocated to Professional Electives?,18 credits,15,18,none,"121, 15, 19, 127",0.678,5.48,20.0,1650.7,2364.0,2384.0,1,0,Correct value (18); omitted page citation.
+6,easy,How many credits are allocated to Open Electives?,15 credits,15,5 credits (Page 19),19,"19, 15, 21, 121",0.727,6.5,17.1,1633.0,2364.0,2381.1,0,1,REGRESSION + HALLUCINATION: said 5 credits (number of courses) instead of 15 credits.
+7,easy,"How many credits are allocated to Project Work, Seminar and Internship?",16 credits,15,16 (Page 15),15,"15, 122, 110, 21",0.684,4.07,16.8,1622.1,2364.0,2380.8,1,0,Exact match; cited Page 15.
+8,easy,How many Open Elective courses are included?,5 courses,19,5,none,"19, 127, 121, 20",0.752,3.79,19.0,1645.5,2364.0,2383.0,1,0,Correct value (5); omitted page citation.
+9,easy,How many Basic Science courses are included?,5 courses,17,5 (Page 17),17,"17, 53, 36, 55",0.736,8.15,17.5,1632.3,2364.0,2381.5,1,0,Exact match; cited Page 17.
+10,easy,What is the title of the document?,AICTE Model Curriculum for UG Degree Course in CSE (AI&DS),1,Not found in the document.,not found,"108, 109, 155, 148",0.599,5.11,19.4,1638.9,2364.0,2383.4,0,0,RETRIEVAL MISS: cover Page 1/3 not retrieved.
+11,hard,Explain how the 163 total credits are distributed across all course categories.,"HSS 15, Basic Science 23, Engineering Science 22, Program Core 54, Professional Electives 18, Open Electives 15, Project/Seminar/Internship 16 and Audit 0.",15,"The 163 total credits are distributed across the following categories with the specified credits:
+
+1. Humanities & Social Science Courses: 15 credits
+2. Basic Science Courses: 23 credits
+3. Engineering Science Courses: 22 credits
+4. Program Core Courses (Branch specific): 54 credits
+5. Professional Elective Courses (Branch specific): 18 credits
+6. Open Elective Courses (Cross Discipline Subjects): 15 credits
+7. Project work, Seminar and Internship in Industry or elsewhere: 16 credits
+8. Audit Courses: 0 credits",none,"15, 16, 19, 21",0.726,10.16,20.1,1641.4,2364.0,2384.1,1,0,All 8 categories exact including Audit 0; omitted page citation.
+12,hard,What is the difference between Professional Electives and Open Electives?,Professional Electives deepen knowledge in AI & DS; Open Electives allow students to study subjects from other disciplines.,"18, 19, 127","Professional Electives are specified in the curriculum and students are required to choose one from a list of options, such as Computer Vision and Image processing, Natural Language Processing, Speech Processing, Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, Support Vector Machines, and others listed in Appendix I. Open Electives are also specified and students can choose any institute wide course that is suitable for their level, not limited to a specific list. (Page 19, Page 121)","19, 121","19, 127, 121, 117",0.675,5.4,16.8,1622.3,2364.0,2380.8,1,0,Clear contrast citing Pages 19 and 121.
+13,hard,Which subjects can be selected under Professional Elective III?,"Computer Vision and Image Processing, NLP or Speech Processing.","27, 121",Computer Vision and Image processing / Natural Language Processing / Speech Processing. (Page 121),121,"127, 121, 19, 125",0.697,6.85,15.5,1617.3,2364.0,2379.5,1,0,All 3 subjects correct; cited Page 121.
+14,hard,Which subjects can be selected under Professional Elective IV?,"Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines.","27, 121",Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines (Page 121),121,"127, 121, 19, 125",0.709,1.16,20.8,1651.1,2364.0,2384.8,1,0,All 4 subjects correct; cited Page 121.
+15,hard,What is the purpose of Open Elective courses?,To broaden knowledge through courses offered by departments other than CSE (AI&DS).,19,"The purpose of Open Elective courses is to allow students to widen their knowledge from other areas of engineering, science, or humanities, and to take any institute wide course suitable for their level, which is the third year for these courses.",none,"19, 148, 127, 107",0.722,7.07,20.6,1650.9,2364.0,2384.6,0,1,"PARTIAL/STRICT: purpose right, but wrongly generalized third year to all OEs (III-V are 4th year)."
+16,hard,"When should Summer Internship I be completed, and what is its duration?",During the summer break between Semesters IV and V; 3–4 weeks.,110,"Summer Internship I should be completed between Semester IV and V, with a duration of 3 to 4 Weeks. (Page 110)",110,"110, 122, 152, 19",0.685,8.48,18.9,1651.1,2364.0,2382.9,1,0,Exact match; cited Page 110.
+17,hard,How are the five Open Electives distributed across the semesters?,Semester V: one; VI: one; VII: two; VIII: one.,19,"The five Open Electives are distributed across the semesters as follows:
+- Open Elective - I in the fifth semester (i.e., third year)
+- Open Elective – II in the sixth semester (i.e., fourth year)
+- Open Elective – III in the seventh semester (i.e., fourth year)
+- Open Elective – IV in the eighth semester (i.e., fourth year)
+- Open Elective - V in the eighth semester (i.e., fourth year) (Page 19)",19,"19, 127, 21, 15",0.713,8.27,20.2,1662.4,2364.0,2384.2,0,1,WRONG: misread OE II as 4th year (3rd) and OE IV as 8th sem (7th).
+18,hard,What is the purpose of Project II according to the curriculum?,"To develop a sufficiently complex AI or Data Science solution, including problem definition, implementation, data modelling/extraction and visualization.",125,Not found in the document.,not found,"148, 60, 122, 115",0.631,8.96,20.2,1662.9,2364.0,2384.2,0,0,RETRIEVAL MISS: larger 500-word chunk diluted Page 125 so it dropped out of top-4.
+19,hard,What are some suggested Professional Electives listed in Appendix I?,"NLP, Speech Processing, Computer Vision, Healthcare AI, Information Retrieval, Advanced ML and others.",127,"Some suggested Professional Electives listed in Appendix I are:
+1. Image Processing and Computer Vision
+2. Natural Language Processing
+3. Speech Processing
+4. Applications of Artificial Intelligence in Healthcare
+5. Information retrieval
+6. Mining of Massive Datasets (or, Techniques of Data Mining)
+7. Mathematics for Machine Learning
+8. Web Technologies for Advanced Data Visualization
+9. Introduction to toolkits for Machine Learning
+10. Advanced Machine Learning
+11. Neural Networks Architectures for Data Analysis",none,"127, 121, 19, 18",0.738,6.64,18.8,1645.9,2364.0,2382.8,1,0,All 11 electives accurate; omitted page citation.
+20,hard,Why does AICTE include internships in the curriculum?,To expose students to industry requirements and provide hands-on experience.,"5, 7",AICTE includes internships in the curriculum to equip students with practical understanding and training about industry practices in a suitable industry or organization.,none,"110, 122, 7, 5",0.803,6.54,18.6,1656.0,2364.0,2382.6,1,0,Matches PDF Page 7; omitted page citation.
+21,unanswerable,What is the placement percentage of VIT University?,Say information is not available.,,Not found in the document.,not found,"147, 154, 153, 21",0.602,6.83,19.5,1634.0,2364.0,2383.5,1,0,Correct refusal.
+22,unanswerable,What is the average salary package for AI & DS graduates in India?,Say information is not available.,,Not found in the document.,not found,"1, 3, 7, 5",0.716,6.15,18.2,1658.0,2364.0,2382.2,1,0,Correct refusal.
+23,unanswerable,Which company offers the highest salary to freshers in India?,Say information is not available.,,Not found in the document.,not found,"147, 107, 110, 108",0.596,6.24,19.9,1661.4,2364.0,2383.9,1,0,Correct refusal.
+24,unanswerable,What is the current admission cutoff for IIT Hyderabad AI & DS?,Say information is not available.,,Not found in the document.,not found,"1, 9, 3, 7",0.693,4.07,18.3,1652.2,2364.0,2382.3,1,0,Correct refusal.
+25,unanswerable,What are the hostel fees at SRM University?,Say information is not available.,,Not found in the document.,not found,"147, 147, 152, 154",0.583,8.79,19.2,1634.2,2364.0,2383.2,1,0,Correct refusal.

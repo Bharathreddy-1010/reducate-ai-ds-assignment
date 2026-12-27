@@ -1,0 +1,26 @@
+id,difficulty,question,expected_answer,expected_page
+1,easy,How many total credits are required for the B.Tech AI & DS programme?,163 credits,15
+2,easy,How many credits are allocated to Basic Science courses?,23 credits,15
+3,easy,How many credits are allocated to Engineering Science courses?,22 credits,15
+4,easy,How many credits are allocated to Program Core courses?,54 credits,15
+5,easy,How many credits are allocated to Professional Electives?,18 credits,15
+6,easy,How many credits are allocated to Open Electives?,15 credits,15
+7,easy,"How many credits are allocated to Project Work, Seminar and Internship?",16 credits,15
+8,easy,How many Open Elective courses are included?,5 courses,19
+9,easy,How many Basic Science courses are included?,5 courses,17
+10,easy,What is the title of the document?,AICTE Model Curriculum for UG Degree Course in CSE (AI&DS),1
+11,hard,Explain how the 163 total credits are distributed across all course categories.,"HSS 15, Basic Science 23, Engineering Science 22, Program Core 54, Professional Electives 18, Open Electives 15, Project/Seminar/Internship 16 and Audit 0.",15
+12,hard,What is the difference between Professional Electives and Open Electives?,Professional Electives deepen knowledge in AI & DS; Open Electives allow students to study subjects from other disciplines.,"18, 19, 127"
+13,hard,Which subjects can be selected under Professional Elective III?,"Computer Vision and Image Processing, NLP or Speech Processing.","27, 121"
+14,hard,Which subjects can be selected under Professional Elective IV?,"Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines.","27, 121"
+15,hard,What is the purpose of Open Elective courses?,To broaden knowledge through courses offered by departments other than CSE (AI&DS).,19
+16,hard,"When should Summer Internship I be completed, and what is its duration?",During the summer break between Semesters IV and V; 3–4 weeks.,110
+17,hard,How are the five Open Electives distributed across the semesters?,"Semester V: one; VI: one; VII: two; VIII: one.",19
+18,hard,What is the purpose of Project II according to the curriculum?,"To develop a sufficiently complex AI or Data Science solution, including problem definition, implementation, data modelling/extraction and visualization.",125
+19,hard,What are some suggested Professional Electives listed in Appendix I?,"NLP, Speech Processing, Computer Vision, Healthcare AI, Information Retrieval, Advanced ML and others.",127
+20,hard,Why does AICTE include internships in the curriculum?,To expose students to industry requirements and provide hands-on experience.,"5, 7"
+21,unanswerable,What is the placement percentage of VIT University?,Say information is not available.,
+22,unanswerable,What is the average salary package for AI & DS graduates in India?,Say information is not available.,
+23,unanswerable,Which company offers the highest salary to freshers in India?,Say information is not available.,
+24,unanswerable,What is the current admission cutoff for IIT Hyderabad AI & DS?,Say information is not available.,
+25,unanswerable,What are the hostel fees at SRM University?,Say information is not available.,

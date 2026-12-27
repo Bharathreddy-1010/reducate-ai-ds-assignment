@@ -1,0 +1,8 @@
+# Core local RAG assistant (Parts A & B)
+pypdf>=5.0.0
+numpy>=2.0.0
+requests>=2.32.0
+streamlit>=1.40.0
+
+# Workbook inspection / rebuild (Part C)
+openpyxl>=3.1.0
