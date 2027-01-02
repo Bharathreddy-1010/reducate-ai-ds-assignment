@@ -4,7 +4,6 @@ UI only: all retrieval and model logic stays in assistant.py and ingest.py.
 """
 
 import os
-import re
 import subprocess
 from html import escape
 
@@ -19,7 +18,9 @@ from assistant import (
     NOT_FOUND_TEXT,
     OLLAMA_URL,
     ask,
+    extract_cited_pages,
     load_index,
+    verify_citations,
 )
 from ingest import PDF_PATH
 
@@ -143,6 +144,22 @@ CUSTOM_CSS = """
     padding: 0.18rem 0.6rem;
     font-weight: 600;
   }
+  .verified-pill {
+    background-color: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+    border-radius: 6px;
+    padding: 0.18rem 0.6rem;
+    font-weight: 600;
+  }
+  .warn-pill {
+    background-color: #FFFBEB;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+    border-radius: 6px;
+    padding: 0.18rem 0.6rem;
+    font-weight: 600;
+  }
 
   /* Calm card shown when the document does not contain the answer */
   .not-found-card {
@@ -239,16 +256,6 @@ def is_not_found(answer: str) -> bool:
     return cleaned == target or cleaned.startswith(target)
 
 
-def extract_cited_pages(answer: str) -> list[int]:
-    """Pull unique PDF page numbers cited like '(Page 15)' in the answer text."""
-    pages = []
-    for match in re.findall(r"\bpage\s+(\d+)\b", answer, flags=re.IGNORECASE):
-        page_num = int(match)
-        if page_num not in pages:
-            pages.append(page_num)
-    return pages
-
-
 def pick_source_passages(passages: list[dict], cited_pages: list[int]) -> list[dict]:
     """Show retrieved passages from cited pages (or the top passage if none cited)."""
     if cited_pages:
@@ -303,19 +310,30 @@ def render_assistant_message(msg: dict) -> None:
     st.write(msg["answer"])
 
     cited_pages = msg["cited_pages"]
+    verified_pages = msg.get("verified_pages", [])
+    unverified_pages = msg.get("unverified_pages", [])
     sources = msg["sources"]
+
     if cited_pages:
         page_label = ", ".join(str(p) for p in cited_pages)
-        page_text = f"PDF Page {page_label}" if len(cited_pages) == 1 else f"PDF Pages {page_label}"
+        base_label = f"PDF Page {page_label}" if len(cited_pages) == 1 else f"PDF Pages {page_label}"
+        if not unverified_pages and verified_pages:
+            badge_html = f'<span class="verified-pill">{escape(base_label)} · Verified</span>'
+        else:
+            unv_label = ", ".join(str(p) for p in unverified_pages)
+            badge_html = (
+                f'<span class="page-pill">{escape(base_label)}</span>'
+                f'<span class="warn-pill">Check Page {escape(unv_label)} (outside retrieved passages)</span>'
+            )
     elif sources:
-        page_text = f"PDF Page {sources[0]['page']}"
+        badge_html = f'<span class="page-pill">PDF Page {sources[0]["page"]}</span>'
     else:
-        page_text = "Page unavailable"
+        badge_html = '<span class="page-pill">Page unavailable</span>'
 
     st.markdown(
         f"""
         <div class="answer-meta">
-          <span class="page-pill">{escape(page_text)}</span>
+          {badge_html}
           <span>Response time: {elapsed:.2f}s</span>
         </div>
         """,
@@ -481,14 +499,28 @@ def main() -> None:
 
             answer = result["answer"]
             not_found = is_not_found(answer)
-            cited_pages = [] if not_found else extract_cited_pages(answer)
-            sources = [] if not_found else pick_source_passages(result["passages"], cited_pages)
+            if not_found:
+                cited_pages, verified_pages, unverified_pages, sources = [], [], [], []
+            else:
+                # Re-use citation verifier output from ask() (fallback computes locally if mocked).
+                if "verified_pages" in result and "unverified_pages" in result:
+                    cited_pages = result.get("cited_pages", extract_cited_pages(answer))
+                    verified_pages = result["verified_pages"]
+                    unverified_pages = result["unverified_pages"]
+                else:
+                    v = verify_citations(answer, result["passages"])
+                    cited_pages = v["cited_pages"]
+                    verified_pages = v["verified_pages"]
+                    unverified_pages = v["unverified_pages"]
+                sources = pick_source_passages(result["passages"], cited_pages)
 
             assistant_msg = {
                 "role": "assistant",
                 "answer": answer,
                 "not_found": not_found,
                 "cited_pages": cited_pages,
+                "verified_pages": verified_pages,
+                "unverified_pages": unverified_pages,
                 "sources": sources,
                 "elapsed_seconds": result["elapsed_seconds"],
             }

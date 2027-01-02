@@ -7,7 +7,6 @@ Leaves `is_correct` and `is_hallucination` blank so you can grade them by hand.
 import argparse
 import csv
 import os
-import re
 import subprocess
 from pathlib import Path
 
@@ -21,6 +20,7 @@ from assistant import (
     OLLAMA_URL,
     TOP_K,
     ask,
+    extract_cited_pages,
     load_index,
 )
 
@@ -32,6 +32,8 @@ OUTPUT_COLUMNS = [
     "expected_page",
     "model_answer",
     "cited_page",
+    "verified_pages",
+    "unverified_pages",
     "retrieved_pages",
     "top_score",
     "response_time_s",
@@ -93,16 +95,13 @@ def get_ollama_model_mb() -> float:
 
 
 def extract_cited_page(answer: str) -> str:
-    """Extract PDF page number(s) like '(Page 15)' or mark as not found."""
+    """Extract PDF page number(s) like '(Page 15)' or '(Pages 18, 19)', or mark not found."""
     clean = answer.strip().lower().rstrip(".")
     target = NOT_FOUND_TEXT.lower().rstrip(".")
     if clean == target or clean.startswith(target):
         return "not found"
 
-    pages = []
-    for match in re.findall(r"\bpage\s+(\d+)\b", answer, flags=re.IGNORECASE):
-        if match not in pages:
-            pages.append(match)
+    pages = [str(p) for p in extract_cited_pages(answer)]
     return ", ".join(pages) if pages else "none"
 
 
@@ -144,6 +143,8 @@ def run_evaluation(
         total_mb = round(py_mb + max(ollama_model_mb, ollama_rss_mb), 1)
 
         cited = extract_cited_page(result["answer"])
+        verified = "" if cited == "not found" else ", ".join(str(p) for p in result.get("verified_pages", []))
+        unverified = "" if cited == "not found" else ", ".join(str(p) for p in result.get("unverified_pages", []))
         retrieved = ", ".join(str(p["page"]) for p in result["passages"])
         top_score = round(result["passages"][0]["score"], 3) if result["passages"] else ""
 
@@ -156,6 +157,8 @@ def run_evaluation(
                 "expected_page": row.get("expected_page", "").strip(),
                 "model_answer": result["answer"],
                 "cited_page": cited,
+                "verified_pages": verified,
+                "unverified_pages": unverified,
                 "retrieved_pages": retrieved,
                 "top_score": top_score,
                 "response_time_s": result["elapsed_seconds"],

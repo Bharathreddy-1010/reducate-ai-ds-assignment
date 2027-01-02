@@ -1,0 +1,95 @@
+id,difficulty,question,expected_answer,expected_page,model_answer,cited_page,verified_pages,unverified_pages,retrieved_pages,top_score,response_time_s,python_rss_mb,ollama_proc_rss_mb,ollama_model_mb,total_memory_mb,is_correct,is_hallucination,notes
+1,easy,What is the official title and year of this AICTE model curriculum document?,2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS),1,"The official title of this AICTE model curriculum document is ""Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)"". The year of this document is 2021, as stated in the document cover and metadata on PDF Page 1.
+
+(Page 1)",1,1,,"7, 1, 5, 7, 3, 9",0.033,6.56,23.8,2328.2,2438.0,2461.8,1,0,Exact title and 2021; cited Page 1 (verified).
+2,easy,How many total credits are proposed for the four-year B.Tech/B.E. AI and DS programme?,163 credits (minor variation allowed as per need of respective disciplines),15,"The total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163.
+
+(Page 15)",15,15,,"15, 7, 3, 5, 1, 92",0.033,2.64,23.0,2350.2,2438.0,2461.0,1,0,Exact 163 credits; cited Page 15 (verified).
+3,easy,How many credits are allocated to Program Core courses in the curriculum summary table?,54 credits,15,"The number of credits allocated to Program Core Courses (PC) is 55.
+
+(Page 17)",17,17,,"17, 15, 18, 17, 17, 19",0.033,1.7,21.3,2343.2,2438.0,2459.3,0,1,WRONG vs summary table (Page 15 says 54; course sum=54): model read AICTE PDF typo header on Page 17 (Credits: 55).
+4,easy,"How many credits correspond to 1 hour of lecture, 1 hour of tutorial, and 2 hours of practical per week?","1 hr Lecture = 1 credit, 1 hr Tutorial = 1 credit, 2 hrs Practical = 1 credit (1 hr Practical = 0.5 credit)",15,"A. Definition of Credit:
+1 Hr. Lecture (L) per week | 1 Credit
+1 Hr. Tutorial (T) per week | 1 Credit
+1 Hr. Practical (P) per week | 0.5 Credit
+2 Hours Practical (P) per week | 1 Credit (Page 15)
+
+(Page 15)",15,15,,"15, 71, 26, 20, 25, 27",0.033,3.72,22.4,2342.8,2438.0,2460.4,1,0,"All 4 credit definitions exact (L=1, T=1, 1h P=0.5, 2h P=1); cited Page 15 (verified)."
+5,easy,What is the internal assessment and end-semester exam weightage for Theory courses?,40% internal assessment and 60% end-semester exam (at least 40% individually in each to pass),21,"The internal assessment and end-semester exam weightage for Theory courses is 40% and 60%, respectively.
+
+(Page 21)",21,21,,"21, 98, 20, 72, 98, 93",0.033,2.01,22.5,2345.9,2438.0,2460.5,1,0,Exact 40% internal / 60% end-sem; cited Page 21 (verified).
+6,easy,What grade is assigned for marks in the range 81-90 according to the marks-to-grades table?,AB/A,21,"The grade assigned for marks in the range 81-90 according to the marks-to-grades table is AB/A.
+
+(Page 21)",21,21,,"21, 21, 15, 81, 121, 125",0.033,2.16,23.1,2340.4,2438.0,2461.1,1,0,Exact AB/A; cited Page 21 (verified).
+7,easy,How many total credits are scheduled in Semester III?,27.5 credits,25,"The total credits scheduled in Semester III are 27.5.
+
+(Page 25)",25,25,,"19, 27, 15, 25, 16, 121",0.031,1.45,23.3,2353.5,2438.0,2461.3,1,0,Exact 27.5 credits; cited Page 25 (verified).
+8,easy,What is the course title and credit value of ES102?,"Programming for Problem Solving; 5 credits (L:3, T:0, P:4)","17, 25, 57","The course title is Programming for Problem Solving and the credit value is 5.
+
+(Page 57)",57,57,,"25, 57, 59, 17, 25, 20",0.032,1.44,21.3,2324.2,2438.0,2459.3,1,0,Exact title (Programming for Problem Solving) and 5 credits; cited Page 57 (verified).
+9,easy,"What is the course title, semester, and credit value of PC208?","Machine Learning; Semester IV; 3 credits (L:3, T:0, P:0)","18, 26, 95","The course title of PC208 is Machine Learning, it is in SEMESTER IV, and the credit value is 3.
+
+(Page 95)",95,95,,"95, 26, 95, 15, 17, 25",0.032,2.08,22.1,2345.1,2438.0,2460.1,1,0,"Exact title (Machine Learning), Semester IV, 3 credits; cited Page 95 (verified)."
+10,easy,What is the mandatory duration of the Student Induction Program (SIP) and when is it offered?,Three weeks; offered right at the start of the first year,"20, 147","The mandatory duration of the Student Induction Program (SIP) is 3 weeks. It is offered at the start of the first year of undergraduate studies.
+
+(Page 147)",147,147,,"147, 152, 20, 153, 151, 149",0.033,2.37,23.8,2346.5,2438.0,2461.8,1,0,"Exact 3 weeks, start of first year; cited Page 147 (verified)."
+11,hard,How does the three-digit course level coding scheme distinguish odd/even semesters and program year?,"Odd numbers are for odd semesters and even numbers for even semesters; the hundreds digit indicates the year (101/102 first year, 201/202 second year, 301/302 third year).",16,"The three-digit course level coding scheme distinguishes between odd and even semesters and the year in which the course is offered. The digit at the hundred's place signifies the year in which the course is offered. Odd numbers are used for odd semester courses and even numbers are used for even semester courses. For example, 101, 102, etc., are for first year odd semester courses, and 201, 202, etc., are for second year even semester courses. (Page 16)",16,16,,"16, 15, 19, 21, 21, 84",0.033,5.03,19.6,2316.8,2438.0,2457.6,1,0,"Core rule exact (hundreds digit=year, odd=odd sem, even=even sem); cited Page 16 (verified). Minor slip in example (called 101/102 odd and 201/202 even)."
+12,hard,"Compare the evaluation weightage and passing requirement of Theory versus Practical courses, and explain what grades FF/F and FR mean.","Theory: 40% internal / 60% end-sem. Practical: 60% internal / 40% end-sem. Both require at least 40% individually in internal and end-sem to pass. FF/F: fail due to marks below cutoff (<40). FR: fail due to shortage of attendance, requiring repeating the course.",21,"For Theory Courses, the weightage of Internal assessment is 40% and the weightage of End Semester Exam is 60%. For Practical Courses, the weightage of Internal assessment is 60% and the weightage of End Semester Exam is 40%. 
+
+FF/F and FR grades are assigned based on the marks obtained. FF/F indicates a fail due to the obtained marks being less than the cutoff, while FR indicates a fail due to a shortage of attendance requiring the student to repeat the course. (Page 21)
+
+Page 21",21,21,,"21, 21, 20, 16, 39, 71",0.033,5.75,19.4,2316.5,2438.0,2457.4,0,0,"INCOMPLETE: weightages (40/60, 60/40) and FF/F & FR meanings exact (Page 21 verified), omitted 40% individual passing requirement."
+13,hard,"What are the three mandatory visits, workshop, and expert lecture requirements specified in Section E?",(a) One industrial visit every semester per branch; (b) One-week workshop during winter break after 5th semester on professional/industry/entrepreneurial orientation; (c) At least one expert lecture per semester per branch by domain-specific industry resource persons.,20,"The three mandatory requirements specified in Section E are:
+
+a. It is mandatory to arrange one industrial visit every semester for the students of each branch.
+b. It is mandatory to conduct a One-week workshop during the winter break after fifth semester on professional/ industry/ entrepreneurial orientation.
+c. It is mandatory to organize at least one expert lecture per semester for each branch by inviting resource persons from domain specific industry.
+
+(Page 20)",20,20,,"20, 62, 68, 63, 147, 7",0.033,4.49,22.5,2336.4,2438.0,2460.5,1,0,All 3 mandatory Section E requirements verbatim; cited Page 20 (verified).
+14,hard,What are the pre-requisites for Quantum Mechanics for Engineers (under BS101) and for Universal Human Values-II (HSMC H-102)?,Quantum Mechanics for Engineers: Mathematics course on differential equations and linear algebra. UHV-II (H-102): None required (Desirable: UHV-I Universal Human Values - Introduction).,"35, 64","For Quantum Mechanics for Engineers (under BS101), the pre-requisites are:
+- Mathematics Course on Differential equations & linear algebra.
+
+For Universal Human Values-II (HSMC H-102), the pre-requisites are:
+- None.
+
+(Page 35)",35,35,,"64, 35, 71, 36, 65, 64",0.033,3.26,19.7,2320.3,2438.0,2457.7,1,0,Both prereqs exact (diff eq & linear algebra; UHV-II None). Cited Page 35 (verified); omitted Page 64 citation and optional Desirable UHV-I.
+15,hard,Which NPTEL/SWAYAM alternative courses and host institutes are listed for ES102 (Programming for Problem Solving)?,"1. Introduction to Programming in C (Prof. Satyadev Nandakumar, IITK); 2. Problem Solving Through Programming in C (Prof. Anupam Basu, IIT KGP).",59,"The NPTEL/SWAYAM alternative courses and host institutes listed for ES102 (Programming for Problem Solving: ES) are:
+
+1. INTRODUCTION TO PROGRAMMING IN C by PROF. SATYADEV from IITK
+2. PROBLEM SOLVING THROUGH PROGRAMMING IN C by PROF. ANUPAM BASU from IIT KGP
+
+(Page 59)",59,59,,"59, 34, 55, 109, 42, 59",0.033,3.88,23.9,2342.3,2438.0,2461.9,1,0,"Both NPTEL C courses and host institutes (IITK, IIT KGP) exact; cited Page 59 (verified). Minor: wrapped surname Nandakumar omitted."
+16,hard,"What programming languages and platforms are specified for PC301 (Programming with Large Datasets Lab), and what do its Spark practicals require students to compute?","Languages/platforms: Map-Reduce, Python, R, Hadoop, Spark. Spark practicals (6-8): (6) box-plots and histograms of numerical variables, (7) classification, and (8) regression on a large dataset (measuring runtime and scaling as nodes are added).",103,"For PC301 (Programming with Large Datasets Lab), the specified programming languages and platforms include Python, R, and platforms like Hadoop, Spark. The Spark practicals require students to compute box-plots and histograms of all the numerical variables in a large multi-variate dataset, perform classification of a large multi-variate dataset into two or more classes, and perform regression in a large dataset. (Page 103)",103,103,,"103, 103, 85, 97, 96, 94",0.033,4.6,17.5,2344.3,2438.0,2455.5,1,0,"Languages/platforms (Python, R, Hadoop, Spark) and Spark practicals 6-8 exact; cited Page 103 (verified)."
+17,hard,"When must Summer Internship-I (EEC301) be completed, how many credits is it, and what is its duration?",Summer break between Semester IV and V; 1.5 credits; 3 to 4 weeks.,"19, 26, 110",Summer Internship-I (EEC301) must be completed between Semester IV and V. It is 1.5 credits and the duration is 3 to 4 weeks. (Page 110),110,110,,"110, 122, 19, 27, 26, 21",0.033,2.76,20.3,2341.5,2438.0,2458.3,1,0,"Exact timing (between Sem IV and V), 1.5 credits, 3-4 weeks; cited Page 110 (verified)."
+18,hard,"How are the five Open Electives (OE) distributed across semesters, and how do Open Electives differ from Professional Electives?","OE distribution: Sem V: 1, Sem VI: 1, Sem VII: 2, Sem VIII: 1 (15 credits total). Open Electives are cross-discipline courses offered by departments other than CSE (AI&DS) to widen knowledge; Professional Electives are branch-specific AI&DS courses (18 credits, 6 courses).","18, 19","The five Open Electives (OE) are distributed across semesters as follows:
+
+- Open Elective - I is in the 5th semester (3rd year).
+- Open Elective - II is in the 6th semester (3rd year).
+- Open Elective - III is in the 7th semester (4th year).
+- Open Elective - IV is in the 7th semester (4th year).
+- Open Elective - V is in the 8th semester (4th year).
+
+Open Electives differ from Professional Electives in that Open Electives are designed for students to widen their knowledge from other areas of engineering, science, or humanities. They are not restricted to Computer Science and Engineering (AI&DS) and can be taken from any institute-wide courses. Professional Electives, on the other hand, are specified in the curriculum for students to take electives related to Artificial Intelligence and Data Science. Professional Electives are mandatory and are offered in slots that allow students to choose from a variety of courses, such as Image Processing and Computer Vision, Natural Language Processing, Speech Processing, and more. Professional Electives are categorized as Professional Elective (PE) and are offered in 3 credits (L: 3, T: 0, P: 0) per semester. Open Electives are also categorized as Professional Elective (PE) but are not mandatory and can be chosen from any institute-wide courses. They are offered in 3 credits (L: 3, T: 0, P: 0) per semester.
+
+(Page 19)",19,19,,"121, 19, 117, 127, 27, 27",0.032,14.32,17.3,2316.3,2438.0,2455.3,1,0,"Exact 5 OE semesters (5th, 6th, 7th, 7th, 8th) and OE vs PE contrast; cited Page 19 (verified). Note: mirrored AICTE Page 121 typo labeling OE as Category PE."
+19,hard,Which software libraries and key deep learning tasks are listed in the Introduction to toolkits for Machine Learning elective in Appendix I?,"Libraries: Scikit-learn, TensorFlow, PyTorch. Tasks: TensorFlow object recognition/CNNs, pre-trained classifiers, saving/loading models, RNN time-series forecasting, NLP with word embeddings/LSTMs, TensorFlow Lite; PyTorch style transfer, text generation, and sentiment analysis.","139, 140","The Introduction to toolkits for Machine Learning elective in Appendix I covers the following software libraries and key deep learning tasks:
+
+- Software for machine learning: Scikit-learn, Tensorflow, Pytorch
+- Basics of TensorFlow, Neural networks that recognize objects, improve accuracy of object recognition using CNN, use pre-trained models to build state-of-the-art classifiers, Saving and Loading models, Time series forecasting with RNNs, Perform NLP tasks using word embeddings, LSTMs
+- Basics of PyTorch, perform style transfer of one image to another, Perform text generation, sentiment analysis with PyTorch
+
+(Page 140)",140,140,,"139, 140, 127, 141, 130, 142",0.033,6.31,20.4,2341.0,2438.0,2458.4,1,0,"All 3 libraries (Scikit-learn, TensorFlow, PyTorch) and TensorFlow/PyTorch tasks exact; cited Page 140 (verified)."
+20,hard,"In Appendix II, how many hours are recommended for SIP Module 1 (Universal Human Values I), Module 2 (Physical Health), Module 7 (Literature), and Module 8 (Creative Practices)?",Module 1 (UHV-I): 22 hours; Module 2 (Physical Health): 51 hours; Module 7 (Literature): 30 hours; Module 8 (Creative Practices): 49 hours.,"150, 151","In Appendix II, the recommended hours for the SIP Modules are as follows:
+- SIP Module 1 (Universal Human Values I) is 22 hours.
+- SIP Module 2 (Physical Health and Related Activities) is 51 hours.
+- SIP Module 7 (Literature / Literary Activities) is 30 hours.
+- SIP Module 8 (Creative Practices) is 49 hours.
+
+(Page 151)",151,151,,"151, 150, 152, 151, 153, 149",0.033,4.79,17.4,2317.2,2438.0,2455.4,1,0,"All 4 SIP module hours exact (22, 51, 30, 49); cited Page 151 (verified)."
+21,unanswerable,What is the annual tuition fee and hostel fee for a B.Tech AI & DS degree under this AICTE model curriculum?,Not found in the document.,,"Not found in the document.
+(Page 7)",not found,,,"3, 7, 1, 5, 15, 7",0.032,1.06,20.8,2381.3,2438.0,2458.8,1,0,Correct refusal (minor Page 7 appended below Not found).
+22,unanswerable,What is the average placement package and highest salary offered to B.Tech AI & DS graduates?,Not found in the document.,,Not found in the document.,not found,,,"7, 15, 3, 1, 5, 92",0.033,7.12,17.4,2343.5,2438.0,2455.4,1,0,Correct refusal.
+23,unanswerable,What is the minimum CGPA required to graduate with honours or First Class with Distinction according to this document?,Not found in the document.,,Not found in the document.,not found,,,"15, 67, 72, 21, 95, 66",0.031,0.86,25.1,2425.9,2438.0,2463.1,1,0,Correct refusal.
+24,unanswerable,How many hours of GPU cloud compute or NVIDIA A100 servers are mandated per student in the AI & DS labs?,Not found in the document.,,"Not found in the document.
+(Page X)",not found,,,"7, 1, 106, 3, 105, 5",0.032,9.28,25.0,2359.7,2438.0,2463.0,1,0,Correct refusal (literal Page X placeholder appended below Not found).
+25,unanswerable,What is the JEE Main admission cutoff rank required for joining B.Tech AI & DS?,Not found in the document.,,Not found in the document.,not found,,,"15, 3, 7, 1, 5, 134",0.033,0.94,25.0,2377.0,2438.0,2463.0,1,0,Correct refusal.

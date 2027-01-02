@@ -67,7 +67,22 @@ Each criterion is scored from **0 to 5** and converted using:
 ## 3. Summary of Scores
 
 Across all 25 evaluated institutions: **mean = 77.64 / 100**, **min = 57.0** (SOA), **max = 89.0** (Thapar).  
-Full rankings, formulas, and conditional formatting are in [university_scoring.xlsx](university_scoring.xlsx) and [university_research.csv](university_research.csv).
+Full executive summary, KPI cards, filterable 25-university table, 2 charts, 25 clickable primary source links, and pre-computed cached formula values (`38` formulas, `0` blank cached values for Google Drive / Numbers preview) are in [university_scoring.xlsx](university_scoring.xlsx) (1-sheet `5-Min Summary` dashboard). Full tabular datasets are in [universities_simple.csv](universities_simple.csv) (10-second `25 × 9` summary) and [university_research.csv](university_research.csv) (full `25 × 24` raw/weighted scores and Buyer-Fit rationale).
+
+### Simple 1-Sheet Layout & `universities_simple.csv`
+[university_scoring.xlsx](university_scoring.xlsx) presents a single-sheet Vice Chancellor and sales-lead dashboard (`5-Min Summary`) with KPI cards, the 100-point rubric, 3 key insights, a color-coded Buyer-Fit legend, an auto-filterable 25-university table (`Rank`, `University`, `City / Campus`, `Score (/100)`, `Confidence`, `Coding Pro Buyer Fit`, `Plain-English Reason`, `Primary Verified Source`), and 2 charts. [universities_simple.csv](universities_simple.csv) exports the clean 9-column, 25-row summary as evaluated values (with raw canonical source URLs).
+
+### Coding Pro Commercial Buyer-Fit Tier Rule (Separate from /100 Score)
+To distinguish academic AI maturity from near-term B2B SaaS buying intent without distorting the 100-point Academic AI Readiness Score or `RANK.EQ` order, a deterministic **Coding Pro Buyer Fit** tier is applied alongside the `/100` score in [university_scoring.xlsx](university_scoring.xlsx), [universities_simple.csv](universities_simple.csv), and [university_research.csv](university_research.csv). Rules are evaluated strictly top-down (first match wins):
+
+1. **`Tier 3 — Build-In-House / Low Near-Term Fit` (6 universities):** `Flagship Self-Build = "Yes"` — conferred **IoE** status (BITS Pilani, Shiv Nadar IoE, MAHE Manipal), **AI-native founding charter** with Penn Engineering MS AI (Plaksha), **spec-disclosed flagship DGX/HPC cluster** with `Placement >= 4` (Thapar, Shiv Nadar IoE), or **full-stack 2026 campus GenAI OS** rollout (UPES: 22,000 ChatGPT Edu + 10,000+ Gemini Enterprise licenses). High academic AI readiness, lower near-term B2B replacement likelihood.
+2. **`Tier 1 — Strong Partner Fit` (9 universities):** Not Tier 3 **AND** `Placement Raw <= 4` **AND** (`Tech Infra Raw <= 3` **OR** `Industry Raw <= 3` **OR** (`Placement Raw <= 3` **AND** `Digital Raw <= 3`)). Captures growing/large private and regional campuses with active AI/CS demand and verified infrastructure, CoE, or digital-learning adoption gaps (Bennett, Amity Noida, KIIT, Manipal University Jaipur, SRM University-AP, JIIT Noida, Amrita Coimbatore, JAIN Bengaluru, SOA).
+3. **`Tier 2 — Selective / CoE Fit` (10 universities):** Remaining campuses (not Tier 3 and not Tier 1) — established universities with partial AI labs, strong placement brand, or large ecosystems suited to modular pilots such as AI-proctored exams, interview prep, or specialized CoEs (Symbiosis, VIT Vellore, PES University, Graphic Era, LPU, Chandigarh University, SASTRA, Karunya, SRMIST, Mahindra University).
+
+Live Excel formula in `University Rankings!W5:W29` (summarized in `Scoring Methodology` rows 35–41):
+```excel
+=IF(V5="Yes","Tier 3 — Build-In-House / Low Near-Term Fit",IF(AND(J5<=4,OR(G5<=3,I5<=3,AND(J5<=3,K5<=3))),"Tier 1 — Strong Partner Fit","Tier 2 — Selective / CoE Fit"))
+```
 
 ---
 

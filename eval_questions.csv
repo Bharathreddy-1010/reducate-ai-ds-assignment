@@ -1,26 +1,26 @@
 id,difficulty,question,expected_answer,expected_page
-1,easy,How many total credits are required for the B.Tech AI & DS programme?,163 credits,15
-2,easy,How many credits are allocated to Basic Science courses?,23 credits,15
-3,easy,How many credits are allocated to Engineering Science courses?,22 credits,15
-4,easy,How many credits are allocated to Program Core courses?,54 credits,15
-5,easy,How many credits are allocated to Professional Electives?,18 credits,15
-6,easy,How many credits are allocated to Open Electives?,15 credits,15
-7,easy,"How many credits are allocated to Project Work, Seminar and Internship?",16 credits,15
-8,easy,How many Open Elective courses are included?,5 courses,19
-9,easy,How many Basic Science courses are included?,5 courses,17
-10,easy,What is the title of the document?,AICTE Model Curriculum for UG Degree Course in CSE (AI&DS),1
-11,hard,Explain how the 163 total credits are distributed across all course categories.,"HSS 15, Basic Science 23, Engineering Science 22, Program Core 54, Professional Electives 18, Open Electives 15, Project/Seminar/Internship 16 and Audit 0.",15
-12,hard,What is the difference between Professional Electives and Open Electives?,Professional Electives deepen knowledge in AI & DS; Open Electives allow students to study subjects from other disciplines.,"18, 19, 127"
-13,hard,Which subjects can be selected under Professional Elective III?,"Computer Vision and Image Processing, NLP or Speech Processing.","27, 121"
-14,hard,Which subjects can be selected under Professional Elective IV?,"Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines.","27, 121"
-15,hard,What is the purpose of Open Elective courses?,To broaden knowledge through courses offered by departments other than CSE (AI&DS).,19
-16,hard,"When should Summer Internship I be completed, and what is its duration?",During the summer break between Semesters IV and V; 3–4 weeks.,110
-17,hard,How are the five Open Electives distributed across the semesters?,"Semester V: one; VI: one; VII: two; VIII: one.",19
-18,hard,What is the purpose of Project II according to the curriculum?,"To develop a sufficiently complex AI or Data Science solution, including problem definition, implementation, data modelling/extraction and visualization.",125
-19,hard,What are some suggested Professional Electives listed in Appendix I?,"NLP, Speech Processing, Computer Vision, Healthcare AI, Information Retrieval, Advanced ML and others.",127
-20,hard,Why does AICTE include internships in the curriculum?,To expose students to industry requirements and provide hands-on experience.,"5, 7"
-21,unanswerable,What is the placement percentage of VIT University?,Say information is not available.,
-22,unanswerable,What is the average salary package for AI & DS graduates in India?,Say information is not available.,
-23,unanswerable,Which company offers the highest salary to freshers in India?,Say information is not available.,
-24,unanswerable,What is the current admission cutoff for IIT Hyderabad AI & DS?,Say information is not available.,
-25,unanswerable,What are the hostel fees at SRM University?,Say information is not available.,
+1,easy,What is the official title and year of this AICTE model curriculum document?,2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS),1
+2,easy,How many total credits are proposed for the four-year B.Tech/B.E. AI and DS programme?,163 credits (minor variation allowed as per need of respective disciplines),15
+3,easy,How many credits are allocated to Program Core courses in the curriculum summary table?,54 credits,15
+4,easy,"How many credits correspond to 1 hour of lecture, 1 hour of tutorial, and 2 hours of practical per week?","1 hr Lecture = 1 credit, 1 hr Tutorial = 1 credit, 2 hrs Practical = 1 credit (1 hr Practical = 0.5 credit)",15
+5,easy,What is the internal assessment and end-semester exam weightage for Theory courses?,40% internal assessment and 60% end-semester exam (at least 40% individually in each to pass),21
+6,easy,What grade is assigned for marks in the range 81-90 according to the marks-to-grades table?,AB/A,21
+7,easy,How many total credits are scheduled in Semester III?,27.5 credits,25
+8,easy,What is the course title and credit value of ES102?,"Programming for Problem Solving; 5 credits (L:3, T:0, P:4)","17, 25, 57"
+9,easy,"What is the course title, semester, and credit value of PC208?","Machine Learning; Semester IV; 3 credits (L:3, T:0, P:0)","18, 26, 95"
+10,easy,What is the mandatory duration of the Student Induction Program (SIP) and when is it offered?,Three weeks; offered right at the start of the first year,"20, 147"
+11,hard,How does the three-digit course level coding scheme distinguish odd/even semesters and program year?,"Odd numbers are for odd semesters and even numbers for even semesters; the hundreds digit indicates the year (101/102 first year, 201/202 second year, 301/302 third year).",16
+12,hard,"Compare the evaluation weightage and passing requirement of Theory versus Practical courses, and explain what grades FF/F and FR mean.","Theory: 40% internal / 60% end-sem. Practical: 60% internal / 40% end-sem. Both require at least 40% individually in internal and end-sem to pass. FF/F: fail due to marks below cutoff (<40). FR: fail due to shortage of attendance, requiring repeating the course.",21
+13,hard,"What are the three mandatory visits, workshop, and expert lecture requirements specified in Section E?","(a) One industrial visit every semester per branch; (b) One-week workshop during winter break after 5th semester on professional/industry/entrepreneurial orientation; (c) At least one expert lecture per semester per branch by domain-specific industry resource persons.",20
+14,hard,What are the pre-requisites for Quantum Mechanics for Engineers (under BS101) and for Universal Human Values-II (HSMC H-102)?,"Quantum Mechanics for Engineers: Mathematics course on differential equations and linear algebra. UHV-II (H-102): None required (Desirable: UHV-I Universal Human Values - Introduction).","35, 64"
+15,hard,Which NPTEL/SWAYAM alternative courses and host institutes are listed for ES102 (Programming for Problem Solving)?,"1. Introduction to Programming in C (Prof. Satyadev Nandakumar, IITK); 2. Problem Solving Through Programming in C (Prof. Anupam Basu, IIT KGP).",59
+16,hard,"What programming languages and platforms are specified for PC301 (Programming with Large Datasets Lab), and what do its Spark practicals require students to compute?","Languages/platforms: Map-Reduce, Python, R, Hadoop, Spark. Spark practicals (6-8): (6) box-plots and histograms of numerical variables, (7) classification, and (8) regression on a large dataset (measuring runtime and scaling as nodes are added).",103
+17,hard,"When must Summer Internship-I (EEC301) be completed, how many credits is it, and what is its duration?","Summer break between Semester IV and V; 1.5 credits; 3 to 4 weeks.","19, 26, 110"
+18,hard,"How are the five Open Electives (OE) distributed across semesters, and how do Open Electives differ from Professional Electives?","OE distribution: Sem V: 1, Sem VI: 1, Sem VII: 2, Sem VIII: 1 (15 credits total). Open Electives are cross-discipline courses offered by departments other than CSE (AI&DS) to widen knowledge; Professional Electives are branch-specific AI&DS courses (18 credits, 6 courses).","18, 19"
+19,hard,"Which software libraries and key deep learning tasks are listed in the Introduction to toolkits for Machine Learning elective in Appendix I?","Libraries: Scikit-learn, TensorFlow, PyTorch. Tasks: TensorFlow object recognition/CNNs, pre-trained classifiers, saving/loading models, RNN time-series forecasting, NLP with word embeddings/LSTMs, TensorFlow Lite; PyTorch style transfer, text generation, and sentiment analysis.","139, 140"
+20,hard,"In Appendix II, how many hours are recommended for SIP Module 1 (Universal Human Values I), Module 2 (Physical Health), Module 7 (Literature), and Module 8 (Creative Practices)?","Module 1 (UHV-I): 22 hours; Module 2 (Physical Health): 51 hours; Module 7 (Literature): 30 hours; Module 8 (Creative Practices): 49 hours.","150, 151"
+21,unanswerable,What is the annual tuition fee and hostel fee for a B.Tech AI & DS degree under this AICTE model curriculum?,Not found in the document.,
+22,unanswerable,What is the average placement package and highest salary offered to B.Tech AI & DS graduates?,Not found in the document.,
+23,unanswerable,What is the minimum CGPA required to graduate with honours or First Class with Distinction according to this document?,Not found in the document.,
+24,unanswerable,How many hours of GPU cloud compute or NVIDIA A100 servers are mandated per student in the AI & DS labs?,Not found in the document.,
+25,unanswerable,What is the JEE Main admission cutoff rank required for joining B.Tech AI & DS?,Not found in the document.,
